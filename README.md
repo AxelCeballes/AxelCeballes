@@ -8,7 +8,7 @@
 </div>
 
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+FullStack+in+training;I+am+from+Argentina;The+world+is+yours." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+FullStack;I+am+from+Argentina;Soporte+IT;Cybersecurity." alt="Typing SVG" /></a>
 </div>
     
 -------------------    
