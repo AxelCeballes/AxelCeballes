@@ -20,23 +20,55 @@
 
 
 <div align="center">
+
   <img src="./banner.jpg" alt="AXL Fullstack Banner" width="100%" />
+
+  <br />
+  <br />
+
+  <h1>Hey, I'm Axel 👋</h1>
+  <p><strong>FullStack Developer</strong> · IT &amp; Technology · Cybersecurity</p>
+
+  <p>
+    <a href="https://www.alastack.online/" target="_blank">
+      <img src="https://img.shields.io/badge/Alastack-Web-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Alastack Web" />
+    </a>
+    <a href="https://www.instagram.com/alastack/" target="_blank">
+      <img src="https://img.shields.io/badge/Alastack-Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Alastack Instagram" />
+    </a>
+    <a href="mailto:axelceballes9@gmail.com">
+      <img src="https://img.shields.io/badge/Email-axelceballes9@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+
 </div>
 
-<br />
+---
 
 <div align="center">
-  <a href="https://www.alastack.online/" target="_blank">
-    <img src="https://img.shields.io/badge/Alastack-Web-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Alastack Web" />
-  </a>
-  <a href="https://www.instagram.com/alastack/" target="_blank">
-    <img src="https://img.shields.io/badge/Alastack-Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Alastack Instagram" />
-  </a>
-</div>
 
+  <p>Welcome to my corner of GitHub. Building my path into the world of technology, learning, creating projects and improving every day.</p>
+
+  <blockquote>
+    <em>SYSTEM ONLINE... WELCOME, STRANGER.</em>
+  </blockquote>
 
 </div>
 
+---
+
+## Technologies
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+</div>
 
 </div>
 
