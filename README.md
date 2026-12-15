@@ -87,3 +87,7 @@
 [![Alastack Web](https://img.shields.io/badge/Alastack-Web-111?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF)](https://www.alastack.online/)
 [![Alastack Instagram](https://img.shields.io/badge/Alastack-Instagram-111?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/alastack/)
 
+<div align="center">
+  <img src="./ellie.jpg" alt="Ellie" width="260" />
+</div>
+
