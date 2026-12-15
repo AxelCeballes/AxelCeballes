@@ -19,7 +19,7 @@
 <div style="background-color:#111; padding:20px 25px; border-radius:12px;">
 
 <pre>
-◈  Class     →  Backend / Full-Stack 
+◈  Class     →  Full-Stack 
 ◈  Origin    →  Argentina 
 </pre>
 
