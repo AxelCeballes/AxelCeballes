@@ -19,7 +19,20 @@
  <samp>
 
 
-<img src = 'https://github.com/MarikIshtar007/MarikIshtar007/blob/master/images/matrix.gif' alt = 'Awesome Matrix Code' align='right'/>
+<div align="center">
+  <img src="./banner.jpg" alt="AXL Fullstack Banner" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://www.alastack.online/" target="_blank">
+    <img src="https://img.shields.io/badge/Alastack-Web-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Alastack Web" />
+  </a>
+  <a href="https://www.instagram.com/alastack/" target="_blank">
+    <img src="https://img.shields.io/badge/Alastack-Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Alastack Instagram" />
+  </a>
+</div>
 
 
 </div>
