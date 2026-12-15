@@ -61,6 +61,9 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb&logoColor=FFFFFF)
 ![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=FFFFFF)
 ![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=FFFFFF)
+![JSON](https://img.shields.io/badge/JSON-111?style=for-the-badge&logo=json&logoColor=FFFFFF)
+![REST API](https://img.shields.io/badge/REST_API-111?style=for-the-badge&logo=fastapi&logoColor=FFFFFF)
+![Render](https://img.shields.io/badge/Render-111?style=for-the-badge&logo=render&logoColor=FFFFFF)
 
 
 </div>
