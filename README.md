@@ -4,7 +4,7 @@
   <b>`プ ロ グ ラ マ`</b>
   <samp>
   </div>
-<div align="center">
+<div align="center"> <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+Full+stack+;The+world+is+yours;i+am+from+argentina;" alt="Typing SVG" /></a>
 </div>
 ---
@@ -48,22 +48,11 @@
 </div>
 
 <br/><br/>
-## Technologies
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=FFFFFF)
-![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
-![PHP](https://img.shields.io/badge/PHP-111?style=for-the-badge&logo=php&logoColor=FFFFFF)
-![Java](https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java&logoColor=FFFFFF)
-![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=FFFFFF)
-![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=FFFFFF)
-![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VSCode](https://img.shields.io/badge/VSCode-111?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
 
 </div>
 
-## DEV
+## Web & Fullstack (MERN + Stack)
+<div align="center">
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
 ![React](https://img.shields.io/badge/React-111?style=for-the-badge&logo=react&logoColor=FFFFFF)
 ![Vite](https://img.shields.io/badge/Vite-111?style=for-the-badge&logo=vite&logoColor=FFFFFF)
@@ -74,15 +63,18 @@
 ![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=FFFFFF)
 ![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=FFFFFF)
 
+
 </div>
 
 ## Lenguajes & Bases de Datos
+<div align="center">
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=FFFFFF)
 ![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
 ![Java](https://img.shields.io/badge/Java-111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF)
 ![PHP](https://img.shields.io/badge/PHP-111?style=for-the-badge&logo=php&logoColor=FFFFFF)
 
 ## Ciberseguridad, Linux, Automatización & Deploys
+<div align="center">
 ![Linux](https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux&logoColor=FFFFFF)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-111?style=for-the-badge&logo=kalilinux&logoColor=FFFFFF)
 ![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker&logoColor=FFFFFF)
@@ -92,6 +84,7 @@
 ![n8n](https://img.shields.io/badge/n8n-111?style=for-the-badge&logo=n8n&logoColor=FFFFFF)
 
 ## Alastack & Contacto
+<div align="center">
 [![Alastack Web](https://img.shields.io/badge/Alastack-Web-111?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF)](https://www.alastack.online/)
 [![Alastack Instagram](https://img.shields.io/badge/Alastack-Instagram-111?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/alastack/)
 
