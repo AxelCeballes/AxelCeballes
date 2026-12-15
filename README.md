@@ -4,7 +4,7 @@
   <b>`プ ロ グ ラ マ`</b>
   <samp>
   </div>
-<div align="center"> <div align="center">
+<div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+Full+stack+;The+world+is+yours;i+am+from+argentina;" alt="Typing SVG" /></a>
 </div>
 ---
@@ -52,7 +52,6 @@
 </div>
 
 ## Web & Fullstack (MERN + Stack)
-<div align="center">
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
 ![React](https://img.shields.io/badge/React-111?style=for-the-badge&logo=react&logoColor=FFFFFF)
 ![Vite](https://img.shields.io/badge/Vite-111?style=for-the-badge&logo=vite&logoColor=FFFFFF)
@@ -67,14 +66,12 @@
 </div>
 
 ## Lenguajes & Bases de Datos
-<div align="center">
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=FFFFFF)
 ![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
 ![Java](https://img.shields.io/badge/Java-111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF)
 ![PHP](https://img.shields.io/badge/PHP-111?style=for-the-badge&logo=php&logoColor=FFFFFF)
 
 ## Ciberseguridad, Linux, Automatización & Deploys
-<div align="center">
 ![Linux](https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux&logoColor=FFFFFF)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-111?style=for-the-badge&logo=kalilinux&logoColor=FFFFFF)
 ![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker&logoColor=FFFFFF)
