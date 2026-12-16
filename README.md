@@ -5,7 +5,7 @@
   <samp>
   </div>
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+Full+stack+;The+world+is+yours;i+am+from+argentina;" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+Full+stack+;The+world+is+yours;i+am+from+argentina;Cybersecurity;Soporte+IT;" alt="Typing SVG" /></a>
 </div>
 
 <br/><br/>
@@ -20,7 +20,7 @@
 <div style="background-color:#111; padding:20px 25px; border-radius:12px;">
 
 <pre>
-◈  Class     →  Full-Stack 
+◈  Class     →  Full-Stack and Cybersecurity
 ◈  Origin    →  Argentina 
 </pre>
 
